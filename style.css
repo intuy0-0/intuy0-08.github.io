@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: white;
+  font-family: Arial, sans-serif;
+}
+
+/* 首页 */
+.index-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.index-logo {
+  width: 625.834px;
+  height: 864px;
+  cursor: pointer;
+}
+
+/* 分类主页面 */
+.main-page {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* 左侧 logo */
+.left-logo {
+  position: relative;
+  padding-left: 84px;
+  display: flex;
+  align-items: center;
+}
+
+.main-logo {
+  width: 467.926px;
+  height: 646px;
+}
+
+/* 右侧图片 */
+.right-gallery {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 135px;
+  overflow: hidden;
+  align-items: center;
+}
+
+.scroll-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.scroll-container img {
+  width: 1188.24px;
+  height: 646.32px;
+  margin: 20px 0;
+  user-select: none;
+  pointer-events: none;
+}
